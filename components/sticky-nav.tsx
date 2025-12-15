@@ -9,6 +9,7 @@ const navItems = [
   { label: "What is Jazz Dance", href: "#what-is-jazz" },
   { label: "My New POV", href: "#my-pov" },
   { label: "CS Bridge", href: "#cs-bridge" },
+  { label: "Learning Objectives", href: "#learning-objectives" },
   { label: "Tech Stack", href: "#tech-stack" },
   { label: "Sources", href: "#sources" },
 ]

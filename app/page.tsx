@@ -7,6 +7,7 @@ import { Sources } from "@/components/sources"
 import { PrintHandout } from "@/components/print-handout"
 import { ScrollProgress } from "@/components/scroll-progress"
 import { JazzContextChallenge } from "@/components/jazz-context-challenge"
+import { CourseObjectives } from "@/components/course-objectives"
 
 export default function Page() {
   return (
@@ -68,6 +69,7 @@ export default function Page() {
             </div>
           </div>
         </section>
+        <CourseObjectives />
         <Sources />
         <PrintHandout />
       </main>

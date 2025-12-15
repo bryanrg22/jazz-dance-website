@@ -4,6 +4,7 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Separator } from "@/components/ui/separator"
 import { Printer } from "lucide-react"
+import Image from "next/image"
 
 export function PrintHandout() {
   const handlePrint = () => {
@@ -61,15 +62,20 @@ export function PrintHandout() {
             <div className="flex items-center justify-between gap-6 print:gap-4">
               <div className="space-y-2 flex-1">
                 <h3 className="font-semibold">Visit the Full Project</h3>
-                <p className="text-sm text-muted-foreground font-mono">https://jazz-dance-website.vercel.app</p>
+                <p className="text-sm text-muted-foreground font-mono">
+                  https://jazz-dance-website-j8y1ocdpm-bryanrg22s-projects.vercel.app
+                </p>
               </div>
-              <div className="w-28 h-28 md:w-32 md:h-32 border-2 border-dashed border-border rounded-lg flex items-center justify-center print:border-solid">
-                <span className="text-xs text-muted-foreground text-center">
-                  QR Code
-                  <br />
-                  Placeholder
-                </span>
-              </div>
+              <figure className="w-28 h-28 md:w-32 md:h-32 border-2 border-border rounded-lg flex items-center justify-center bg-white print:border-solid overflow-hidden">
+                <Image
+                  src="/qr_code.png"
+                  alt="QR code linking to my OJD final project website"
+                  width={128}
+                  height={128}
+                  className="w-full h-full object-contain"
+                  priority
+                />
+              </figure>
             </div>
           </CardContent>
         </Card>
