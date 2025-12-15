@@ -17,20 +17,20 @@ export function CSBridge() {
 
   const getExplanation = (value: number) => {
     if (value < 30) {
-      return "Without enough constraints, there's no structure—just chaos. In jazz, you need the rules to break them meaningfully. In code, you need architecture to build innovation on."
+      return "Too few constraints means there is no structure to the performance, and every section will play chaos. In Jazz, to break the rules, you have to establish some first. In code, you need to establish a system design first in order to build layered innovative project."
     }
     if (value > 70) {
-      return "Too many constraints kill creativity. Jazz becomes mechanical. Code becomes brittle. The sweet spot is having just enough structure to enable expression, not stifle it."
+      return "Too many boundaries become counter productive to the whole goal of jazz. The performance becomes mechanical, and coding becomes brittle. The sweet spot is having just enough boundaries to enable extreme levels of expression."
     }
-    return "This is where magic happens: enough structure to provide coherence, enough freedom to allow creativity. Jazz thrives here. So does great software design."
+    return "This is the sweet spot where the most interesting things happen. Enough boundaries to maintain coherence and enough freedom to allow for creativity. Great software design and jazz both thrive here."
   }
 
   const getCSParallel = (value: number) => {
     if (value < 30) {
-      return "Like coding without types, tests, or architecture—technically possible, but you end up with spaghetti code that no one can maintain or understand."
+      return "Like coding without any type, test, or architecture. Technically possible, but the code will be a tangled mess that is impossible to maintain, let alone for anyone to understand or enjoy working with."
     }
     if (value > 70) {
-      return "Like over-engineered software with excessive abstraction layers, rigid design patterns, and premature optimization—technically correct but impossible to adapt or evolve."
+      return "Over-engineered software with too many layers can create rigid design patterns, and premature optimization. While this is the correct technical approach, it makes it impossible to adapt or evolve or innovate!"
     }
     return "Like well-designed APIs: clear contracts that enable flexibility. RESTful principles, modular architecture, design systems—they create boundaries that actually increase creative possibilities."
   }
@@ -54,13 +54,11 @@ export function CSBridge() {
         <Card className="mb-8">
           <CardContent className="pt-6">
             <p className="leading-relaxed text-muted-foreground">
-              As a CS major, I found myself naturally looking for patterns and systems. But jazz dance taught me that{" "}
-              <strong className="text-foreground">
-                not everything worth understanding can be reduced to algorithms
-              </strong>
-              . Context matters. Lineage matters. The bodies doing the dancing matter. That said, thinking about jazz as
-              a <em>system of improvisation under constraints</em> helped me grasp something fundamental about both
-              disciplines: the relationship between structure and freedom.
+              As a CS major who has practiced pattern and system recognition, Jazz has taught me that not all systems
+              worth understanding can be simplified to simple algorithms (set of instructions). Jazz taught me that
+              context is important. Lineage is important. And so are the people that are engaged in the dance. With that
+              in mind, jazz as a system of improvisation under constraints taught me something important about both
+              disciplines: the balance between structure and freedom.
             </p>
           </CardContent>
         </Card>
@@ -117,11 +115,11 @@ export function CSBridge() {
 
             <div className="pt-4 border-t border-border">
               <p className="text-sm leading-relaxed text-muted-foreground">
-                <strong className="text-foreground">Key insight:</strong> In computer science, constraints look like
-                specs, APIs, tests, and rules—but they’re what make safe creativity possible. Jazz showed me that
-                constraints aren’t neutral: they’re cultural, historical, and human, and they can either protect lineage
-                or erase it. Connecting CS and jazz made me realize that good systems (in code or in culture) don’t just
-                optimize outcomes—they also protect meaning.
+                <strong className="text-foreground">Key insight:</strong> Every specification, API, test, and rule in
+                computer science functions as a constraint, and while they may seem to inhibit freedom, they actually
+                protect the type of creativity that is only safe to explore within certain boundaries. The insight I
+                gained in Computer Science and Jazz is that good systems, whether coded or cultural, are not only about
+                optimizing positive outcomes, but also about preserving the valuable outcomes.
               </p>
             </div>
           </CardContent>

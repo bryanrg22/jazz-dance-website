@@ -27,11 +27,13 @@ export function MyNewPOV() {
             </CardHeader>
             <CardContent>
               <p className="leading-relaxed">
-                My new POV is that jazz dance is basically a blueprint for being human: you don’t get freedom by having
-                zero constraints—you get it by learning the right constraints and then playing inside them with
-                intention. Jazz dance means I’m responsible for context: I can’t separate movement from the people and
-                communities it came from. So now, when I watch or practice jazz, I’m not just asking “is it good?”—I’m
-                asking “what is it doing, who is it for, and who is it leaving out?” <CitationChip citationId="1" />
+                I have realized that jazz dance, in essence, functions as an illustration of what it is to be human: true
+                autonomy/freedom is achieved not by having no restrictions, but by acquiring the appropriate
+                restrictions and subsequently working within them purposefully. Jazz dance signifies to the dancer that
+                they are responsible for the history and movement that comes with jazz. It is not possible to separate
+                the movement from the people and the communities it originated from. So, as I practice and observe jazz,
+                I have to think “what is it doing, who is it for, and who is it leaving out?” instead of “is it good?”{" "}
+                <CitationChip citationId="1" />
               </p>
             </CardContent>
           </Card>
@@ -46,22 +48,22 @@ export function MyNewPOV() {
                 <li className="flex gap-3">
                   <span className="text-primary font-semibold shrink-0">→</span>
                   <span className="leading-relaxed">
-                    When we discussed rhythm as more than music—as a reflection of people, place, and lived
-                    experience—it changed how I define “skill.”
+                    The conversations about all the other meanings of rhythm and how reflecting on other people, places
+                    and lived experience, changed how I think about skill.
                   </span>
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-semibold shrink-0">→</span>
                   <span className="leading-relaxed">
-                    The swing unit reframed jazz as something that builds “us,” not just individual talent—music as
-                    social glue, not background sound. <CitationChip citationId="2" />
+                    During the swing unit, reframing Jazz as something that builds “us” rather than individual talent,
+                    as music being social glue rather than background closure. <CitationChip citationId="2" />
                   </span>
                 </li>
                 <li className="flex gap-3">
                   <span className="text-primary font-semibold shrink-0">→</span>
                   <span className="leading-relaxed">
-                    Reading about “stepping out of whiteness” pushed me to think about jazz spaces as cultural labor—and
-                    to notice how race and identity shape what gets respected or dismissed.
+                    Thinking about “stepping out of whiteness” made me think about jazz spaces as cultural labor and
+                    made me aware of how race and identity forge what gets acknowledged or ignored.
                   </span>
                 </li>
               </ul>
@@ -74,10 +76,10 @@ export function MyNewPOV() {
             </CardHeader>
             <CardContent>
               <p className="leading-relaxed">
-                The tension I still sit with: the more jazz gets polished for industry or academics, the easier it is to
-                lose the emotional roots and social purpose—like it becomes “precise” but less alive. At the same time,
-                preservation and teaching matter, so the real question is how to teach without flattening.{" "}
-                <CitationChip citationId="3" />
+                From my understanding, as Jazz music composition moves further away from its emotional roots and social
+                purpose, and becomes more finely crafted, it becomes less “Jazz.” I know that there is an importance to
+                preservation, so my challenge becomes: to teach how to preserve the depth of jazz history without
+                flattening it. <CitationChip citationId="3" />
               </p>
             </CardContent>
           </Card>
@@ -88,10 +90,11 @@ export function MyNewPOV() {
             </CardHeader>
             <CardContent>
               <p className="leading-relaxed">
-                This changes how I move through everything else, including tech. In CS, I build systems that shape human
-                behavior—so now I want to design with the same questions we used in class: whose narrative is present,
-                what gestures mean, and whose interests are being preserved. If jazz dance is a living system, then the
-                goal isn’t to freeze it—it’s to keep it connected to its people while still letting it evolve.
+                This course and my understanding of how Jazz came to be also changes how I approach the rest of the
+                world, including tech. In Comp Science, I build systems that manipulate human behavior, and now I want
+                to design around the questions from class: Whose story do we have (whose is it?); What are the
+                significant gestures? What interests are being kept? If jazz dance is a living system, the goal is not
+                to freeze it but rather to keep alive in relationship with people and to continue evolving.
               </p>
             </CardContent>
           </Card>

@@ -21,10 +21,11 @@ export function WhatIsJazzDance() {
             </CardHeader>
             <CardContent>
               <p className="text-sm leading-relaxed text-muted-foreground">
-                Jazz dance is an African diasporic form of movement built on rhythm, improvisation, and social
-                connection. It’s not just choreography—it’s a way of communicating identity and community through the
-                body. Jazz lives in how dancers respond to music, to each other, and to the space they’re in. The “jazz”
-                part is the constant conversation between tradition and invention. <CitationChip citationId="1" />
+                Jazz dance is an African scattered form of movement grounded in rhythmic, improvisation, and social
+                connection. Not choreography. It is identity and community embodied. Jazz lives in the responsiveness of
+                the dancers to the music, to one another, and to the surrounding space. The “Jazz” is in the interplay
+                between the old and the new, and how it has evolved as times have passed.{" "}
+                <CitationChip citationId="1" />
               </p>
             </CardContent>
           </Card>
@@ -35,11 +36,11 @@ export function WhatIsJazzDance() {
             </CardHeader>
             <CardContent>
               <p className="text-sm leading-relaxed text-muted-foreground">
-                In this course, I learned to treat jazz dance as something shaped by history: the transatlantic slave
-                trade, survival, community gathering, and the retention/reimagining of African cultural ideas. As jazz
-                traveled through time and spaces (social gatherings → clubs → stage/industry), the movement evolved—but
-                the stakes stayed: ownership, representation, and the struggle over what counts as “real.”{" "}
-                <CitationChip citationId="2" />
+                During this course, I developed a historical perspective of jazz dance as connected to the transatlantic
+                slave trade, survival, communal gathering, and the African cultural ideas reimagining. As jazz moved
+                through different locations (social gatherings to clubs to the mainstages/industry), the movement
+                changed, but the stakes remained the same: who owns the dance?, who represents the dance?, and what is
+                “real”? <CitationChip citationId="2" />
               </p>
             </CardContent>
           </Card>
@@ -52,16 +53,17 @@ export function WhatIsJazzDance() {
               <div>
                 <p className="text-sm font-semibold">Example 1:</p>
                 <p className="text-sm text-muted-foreground">
-                  Ring shout / early communal practices — movement as community memory, spirituality, and collective
-                  rhythm (not “performance,” but purpose).
+                  Ring Shout / Early Communal Practices — Movement with others as a community, shaping and creating
+                  memories, spirituality, and collectively using rhythm. It is not a “performance,” but rather a
+                  purposeful movement for a community.
                 </p>
               </div>
               <Separator />
               <div>
                 <p className="text-sm font-semibold">Example 2:</p>
                 <p className="text-sm text-muted-foreground">
-                  Swing as social energy — “swing” isn’t just a beat; it’s social chemistry: how the music brings people
-                  together and carries moods/memories.
+                  Swing as social energy — “Swing” isn’t just a beat but rather it’s also social chemistry, where we
+                  question how music brings people together while carrying moods, memories, and history.
                 </p>
               </div>
             </CardContent>

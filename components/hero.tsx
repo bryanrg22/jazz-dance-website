@@ -27,12 +27,12 @@ export function Hero() {
                   <span className="font-semibold text-primary">Theme:</span> Constraints create freedom
                 </p>
                 <p className="text-base leading-relaxed">
-                  <span className="font-semibold text-primary">Thesis:</span> By looking at jazz dance as improvisation
-                  inside real cultural constraints (rhythm, community, lineage), I argue that jazz is less a fixed style
-                  and more a living system of expression that carries history while making room for new identity. This
-                  will demonstrate why “what makes jazz jazz” isn’t just steps—it’s context, ownership, and whose
-                  narrative is being preserved—and why that’s the same kind of thinking I use in computer science when I
-                  design systems that need both structure and creativity.
+                  <span className="font-semibold text-primary">Thesis:</span> By analyzing Jazz dance performance as
+                  bounded by culture (rhythm, community, and lineage), jazz is not a fixed style but rather a dynamic
+                  system of communicating historical expressions and involving new identities. This is the reason “what
+                  makes jazz jazz” not just simply steps, but also the context, the ownership, the narrative that is
+                  being preserved still to this day. This is the same thought process I utilize in computer science when
+                  I create systems that require the utmost balance between order and creativity.
                 </p>
               </div>
             </CardContent>
