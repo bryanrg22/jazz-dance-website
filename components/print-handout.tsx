@@ -77,7 +77,7 @@ export function PrintHandout() {
               <div className="space-y-2 flex-1">
                 <h3 className="font-semibold">Visit the Full Project</h3>
                 <p className="text-sm text-muted-foreground font-mono print:text-xs">
-                  https://jazz-dance-website-j8y1ocdpm-bryanrg22s-projects.vercel.app
+                  https://jazz-dance-website.bryansramirez.com/
                 </p>
               </div>
               <figure className="w-28 h-28 md:w-32 md:h-32 border-2 border-border rounded-lg flex items-center justify-center bg-white print:border-solid print:w-24 print:h-24 overflow-hidden">
